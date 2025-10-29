@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Victoria's Journal</title>
+  <style>
+    /* --- General Page Style --- */
+    body {
+      background-color: #f4f4f4;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    #container {
+      width: 800px;
+      margin: 30px auto;
+      background-color: cyan;
+    }
+
+    h1 {
+      color: blue;
+      margin-bottom: 0;
+      font-weight: bold;
+    }
+
+    h3 {
+      color: light blue;
+      margin-top: 0;
+      font-style: italic;
+    }
+
+    /* --- Boxes and Layout --- */
+    .box {
+      background-color: white;
+      border: 1px solid #aac;
+      margin: 15px 0;
+      border-radius: 10px;
+    }
+
+    #friends {
+      float: left;
+      width: 200px;
+      background-color: cyan;
+      margin-right: 20px;
+      border-radius: 10px;
+    }
+
+    #friends h2 {
+      text-align: center;
+      color: sky blue;
+    }
+
+    #friends ul {
+      list-style-type: none;
+    }
+
+    #friends li {
+      margin: 5px 0;
+    }
+
+    #friends a {
+      text-decoration: none;
+      color: grey;
+    }
+
+    #entries {
+      overflow: hidden; /* ensures layout stays clean */
+    }
+
+    .entry img {
+      float: right;
+      width: 100px;
+      height: auto;
+      border-radius: 5px;
+      margin-left: 15px;
+    }
+
+    .entry h2 {
+      margin-top: 0;
+      color: Black;
+    }
+
+    .date {
+      font-weight: bold;
+      color: Black;
+    }
+
+    .entry p {
+      line-height: 1.4em;
+      color: Grey;
+    }
+  </style>
+</head>
+<body>
+  <div id="container">
+    <h1>Victoria's Journal</h1>
+    <h3>So fresh and so clean</h3>
+
+    <div id="friends" class="box">
+      <h2>Friends</h2>
+      <ul>
+        <li><a href="#">Jill Bullens</a></li>
+        <li><a href="#">Meg Will</a></li>
+        <li><a href="#">Claire De Lune</a></li>
+      </ul>
+    </div>
+
+    <div id="entries">
+      <div class="entry box">
+        <h2><span class="date">04/09/08:</span> Spatulas</h2>
+        <p>Yesterday, I went to the store and got some much-needed spatulas! (What better way to say I love myself than to buy myself a spatula?)</p>
+        <img src="spatula.png" alt="Spatula">
+      </div>
+
+      <div class="entry box">
+        <h2><span class="date">04/08/08:</span> Cookie Cupcakes</h2>
+        <p>My favorite cartoon character is Cookie, and my favorite dessert is cupcakes. So Cookie Cupcakes are best of both worlds! Did you know? Cookie characters once said, "Sometimes me think what is love, and then me think love is what cookie is for. Give me the last cookie for YOU." I wonder if the same applies for cupcakes!</p>
+        <img src="cupcakes.png" alt="Cupcakes">
+      </div>
+    </div>
+  </div>
+</body>
+</html>
